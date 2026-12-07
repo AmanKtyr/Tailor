@@ -1,6 +1,12 @@
 ---
 name: documentation
-description: Governs code comments, API documentation, JSDoc/TSDoc typing docs, README standards, and prevents verbose filler documentation.
+description: Governs code comments, API documentation, JSDoc/TSDoc typing docs, README standards, and prevents verbose filler documentation. Use when writing or reviewing public APIs, docstrings, or technical docs.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: documentation
 ---
 
 # Documentation & Comments Skill

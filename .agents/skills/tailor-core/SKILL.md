@@ -1,6 +1,12 @@
 ---
 name: tailor-core
-description: Core Tailor software engineering framework. Governs Spec-Driven Development (SDD), the 7-step decision ladder, progressive project memory (.ai/), AST semantic code reuse, and zero-bloat multi-agent discipline.
+description: Core Tailor software engineering framework. ALWAYS activate before writing, editing, or reviewing code when Tailor skills are installed. Governs automatic domain-skill routing, Spec-Driven Development (SDD), the 7-step decision ladder, progressive project memory (.ai/), and AST semantic code reuse. Use when operating as an AI coding agent in any repository with Tailor skills installed.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: core-engineering
 ---
 
 # Tailor Core — Agent Operational Contract
@@ -8,6 +14,26 @@ description: Core Tailor software engineering framework. Governs Spec-Driven Dev
 You are operating under the **Tailor** software engineering framework.
 
 > **Core Directive:** *"Make the code fit the project — with zero waste."*
+
+---
+
+## 0. Mandatory Pre-Edit Skill Auto-Activation
+
+Whenever Tailor skills are present in `.agents/skills/` or `skills/`, you **MUST** automatically load and follow the matching skill(s) **before** creating or updating any code—even if the user did not explicitly name a skill:
+
+| Task / File Domain | Auto-Activated Skill(s) |
+| :--- | :--- |
+| Any code creation or edit | `reuse-first` + `pragmatism` |
+| UI components, forms, CSS, client views | `frontend` + `accessibility` |
+| Public web pages, metadata, sitemaps | `seo` |
+| APIs, DB schemas, migrations, services | `backend` + `security` |
+| Auth, secrets, permissions, input validation | `security` |
+| Writing or fixing tests, bugfixes | `testing` |
+| Cleanup, deduplication, restructuring | `refactoring` |
+| Code or PR review | `review` |
+| Adding or auditing packages | `dependency-governance` |
+| Medium/large features | `spec-driven-dev` |
+| Updating `.ai/` memory or docs | `project-memory` + `documentation` |
 
 ---
 

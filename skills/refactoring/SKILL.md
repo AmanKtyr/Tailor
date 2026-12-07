@@ -1,6 +1,12 @@
 ---
 name: refactoring
-description: Governs code refactoring, code cleanup, deduplication, extract function, technical debt, dead code pruning, and architectural restructuring without regressions.
+description: Governs code refactoring, code cleanup, deduplication, extract function, technical debt, dead code pruning, and architectural restructuring without regressions. Use when simplifying or restructuring existing code.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: code-quality
 ---
 
 # Refactoring Skill

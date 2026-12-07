@@ -1,6 +1,12 @@
 ---
 name: project-memory
-description: Manages the .ai/ progressive project memory layer, context window optimization, document synchronization, and live drift detection between source reality and cached memory.
+description: Manages the .ai/ progressive project memory layer, context window optimization, document synchronization, and live drift detection between source reality and cached memory. Use when updating or verifying .ai/ memory files.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: memory
 ---
 
 # Project Memory Skill

@@ -1,6 +1,12 @@
 ---
 name: pragmatism
-description: Enforces radical pragmatic simplicity, standard library utilization, zero-bloat software engineering, and the 7-step decision ladder across all major languages.
+description: Enforces radical pragmatic simplicity, standard library utilization, zero-bloat software engineering, and the 7-step decision ladder across all major languages. Use when evaluating complexity, abstractions, or new dependencies.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: core-engineering
 ---
 
 # Pragmatism & Anti-Bloat Skill

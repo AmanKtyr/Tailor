@@ -1,6 +1,12 @@
 ---
 name: testing
-description: Governs automated testing discipline, unit tests, integration tests, vitest, jest, pytest, mocking boundaries, anti-flakiness, behavioral assertions, regression tests, and truthful verification.
+description: Governs automated testing discipline, unit tests, integration tests, vitest, jest, pytest, mocking boundaries, anti-flakiness, behavioral assertions, regression tests, and truthful verification. Use when writing, fixing, or running tests.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: testing
 ---
 
 # Testing Discipline Skill

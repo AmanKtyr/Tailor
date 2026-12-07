@@ -1,6 +1,12 @@
 ---
 name: spec-driven-dev
-description: Enforces Spec-Driven Development (SDD). Converts user intent into formal specifications, reuse-aware technical architecture plans, and granular, verified task checklists.
+description: Enforces Spec-Driven Development (SDD). Converts user intent into formal specifications, reuse-aware technical architecture plans, and granular, verified task checklists. Use when planning medium-to-large features or subsystem changes.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: workflow
 ---
 
 # Spec-Driven Development (SDD) Skill

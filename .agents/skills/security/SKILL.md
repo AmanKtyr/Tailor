@@ -1,6 +1,12 @@
 ---
 name: security
-description: Enforces security engineering principles, OWASP Top 10 defenses, zero hardcoded secrets, auth, JWT, passwords, CORS, encryption, XSS, SQLi, IDOR, SSRF, and vulnerability scanning.
+description: Enforces security engineering principles, OWASP Top 10 defenses, zero hardcoded secrets, auth, JWT, passwords, CORS, encryption, XSS, SQLi, IDOR, SSRF, and vulnerability scanning. Use when implementing auth, APIs, or running security audits.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: security
 ---
 
 # Security Engineering & Fortification Skill

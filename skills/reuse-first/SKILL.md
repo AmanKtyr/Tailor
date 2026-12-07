@@ -1,6 +1,12 @@
 ---
 name: reuse-first
-description: Enforces reuse-first software engineering. Prevents duplicate components, utilities, hooks, functions, CSS classes, and abstractions by searching existing workspace code first.
+description: Enforces reuse-first software engineering. Prevents duplicate components, utilities, hooks, functions, CSS classes, and abstractions by searching existing workspace code first. Use when creating or refactoring helpers, hooks, or components.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: core-engineering
 ---
 
 # Reuse-First Engineering Skill

@@ -1,6 +1,12 @@
 ---
 name: architecture
-description: Governs software architecture design, modular monolith patterns, layer boundary enforcement, and Architecture Decision Record (ADR) lifecycle management.
+description: Governs software architecture design, modular monolith patterns, layer boundary enforcement, and Architecture Decision Record (ADR) lifecycle management. Use when designing system boundaries, modules, or recording ADRs.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: architecture
 ---
 
 # Architecture Skill

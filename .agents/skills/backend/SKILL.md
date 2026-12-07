@@ -1,6 +1,12 @@
 ---
 name: backend
-description: Governs backend architecture, API endpoints, REST, GraphQL, database schemas, SQL, ORM, Prisma, Drizzle, migrations, transactions, concurrency, idempotency, and error handling standards.
+description: Governs backend architecture, API endpoints, REST, GraphQL, database schemas, SQL, ORM, Prisma, Drizzle, migrations, transactions, concurrency, idempotency, and error handling standards. Use when building APIs, services, or data layers.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: backend
 ---
 
 # Backend Engineering Skill

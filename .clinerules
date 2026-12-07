@@ -33,3 +33,12 @@ Before writing any new function, hook, utility, or component, execute this seque
 
 ### 6. Truthful Verification
 - Run targeted tests and verify changes before completion. Never fabricate test passes or security claims without running the verification command and confirming exit code 0.
+
+### 7. Mandatory Skill Auto-Activation
+- **ALWAYS** check `.agents/skills/` (or `skills/`) and automatically load & follow the matching `SKILL.md` **before** writing or updating any code:
+  - **Every code change:** `tailor-core`, `reuse-first`, `pragmatism`
+  - **UI / Components / CSS:** `frontend` + `accessibility` (and `seo` for public pages)
+  - **APIs / Database / Auth:** `backend` + `security`
+  - **Tests / Bugfixes:** `testing`
+  - **Refactoring / Reviews / Docs / Deps:** `refactoring`, `review`, `documentation`, `dependency-governance`
+  - **Medium/Large features:** `spec-driven-dev`

@@ -41,4 +41,27 @@ describe('Skills CLI Command', () => {
     await runSkillsCommand(tempDir, 'sync', undefined, { json: true });
     expect(fs.existsSync(path.join(tempDir, '.agents', 'skills', 'my-skill', 'SKILL.md'))).toBe(true);
   });
+
+  it('scaffolds a compliant skill with init and passes validate', async () => {
+    process.exitCode = undefined;
+    await runSkillsCommand(tempDir, 'init', 'api-contract', { json: true });
+    expect(process.exitCode).toBeUndefined();
+
+    const createdPath = path.join(tempDir, 'skills', 'api-contract', 'SKILL.md');
+    expect(fs.existsSync(createdPath)).toBe(true);
+
+    await runSkillsCommand(tempDir, 'validate', 'api-contract', { json: true });
+    expect(process.exitCode).toBeUndefined();
+  });
+
+  it('sets non-zero exitCode when validating an invalid skill', async () => {
+    const badDir = path.join(tempDir, 'skills', 'broken-skill');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(path.join(badDir, 'SKILL.md'), '# Missing frontmatter');
+
+    process.exitCode = undefined;
+    await runSkillsCommand(tempDir, 'validate', 'broken-skill', { json: true });
+    expect(process.exitCode).toBe(1);
+    process.exitCode = undefined;
+  });
 });

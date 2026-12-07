@@ -1,6 +1,12 @@
 ---
 name: review
-description: Guides comprehensive code and architecture reviews (/review or tailor review), evaluating duplication, security risks, performance bottlenecks, and convention adherence.
+description: Guides comprehensive code and architecture reviews (/review or tailor review), evaluating duplication, security risks, performance bottlenecks, and convention adherence. Use when reviewing pull requests, diffs, or architecture.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: code-quality
 ---
 
 # Code & Architecture Review Skill

@@ -216,5 +216,21 @@ export function createProgram(): Command {
       await runSkillsCommand(process.cwd(), 'info', name, options);
     });
 
+  skillsCmd
+    .command('validate [name]')
+    .description('Validate skills against the Agent Skills (agentskills.io) open specification')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (name, options) => {
+      await runSkillsCommand(process.cwd(), 'validate', name, options);
+    });
+
+  skillsCmd
+    .command('init <name>')
+    .description('Scaffold a new Agent Skills (agentskills.io) compliant skill under skills/<name>/')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (name, options) => {
+      await runSkillsCommand(process.cwd(), 'init', name, options);
+    });
+
   return program;
 }

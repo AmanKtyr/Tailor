@@ -1,6 +1,12 @@
 ---
 name: accessibility
-description: Enforces web accessibility (a11y), WCAG 2.1 AA guidelines, keyboard navigation, focus management, semantic HTML, and ARIA patterns.
+description: Enforces web accessibility (a11y), WCAG 2.1 AA guidelines, keyboard navigation, focus management, semantic HTML, and ARIA patterns. Use when building or auditing UI components, forms, dialogs, or interactive web views.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: frontend-quality
 ---
 
 # Accessibility (a11y) Skill

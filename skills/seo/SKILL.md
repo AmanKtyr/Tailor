@@ -1,6 +1,12 @@
 ---
 name: seo
-description: Governs Technical SEO, Google Helpful Content (E-E-A-T) compliance, organic search ranking, and human-grade anti-AI content writing for public web applications.
+description: Governs Technical SEO, Google Helpful Content (E-E-A-T) compliance, organic search ranking, and human-grade anti-AI content writing for public web applications. Use when building public-facing pages, metadata, or sitemaps.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: frontend-quality
 ---
 
 # SEO & Humanized Content Engineering Skill

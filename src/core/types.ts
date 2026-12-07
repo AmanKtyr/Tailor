@@ -110,5 +110,8 @@ export interface SkillManifest {
   description: string;
   path: string;
   body: string;
+  license?: string;
+  compatibility?: string;
+  allowedTools?: string;
   metadata?: Record<string, unknown>;
 }

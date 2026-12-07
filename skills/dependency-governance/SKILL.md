@@ -1,6 +1,12 @@
 ---
 name: dependency-governance
-description: Evaluates new and installed packages, npm install, pip install, package audit, micro-packages, supply-chain security, maintenance status, and license compatibility.
+description: Evaluates new and installed packages, npm install, pip install, package audit, micro-packages, supply-chain security, maintenance status, and license compatibility. Use when adding, upgrading, or auditing external dependencies.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: governance
 ---
 
 # Dependency Governance Skill

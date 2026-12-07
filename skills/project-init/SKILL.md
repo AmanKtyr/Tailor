@@ -1,6 +1,12 @@
 ---
 name: project-init
-description: Guides project initialization, interactive product discovery, developer expertise assessment, stack selection matrix, and automated Architecture Decision Record (ADR) setup.
+description: Guides project initialization, interactive product discovery, developer expertise assessment, stack selection matrix, and automated Architecture Decision Record (ADR) setup. Use when bootstrapping a new project or running /init-project.
+license: MIT
+compatibility: Agent Skills (agentskills.io) compatible coding agents
+metadata:
+  author: tailor
+  version: "1.4.0"
+  category: workflow
 ---
 
 # Project Initialization Skill

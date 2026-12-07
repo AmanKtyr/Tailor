@@ -11,6 +11,7 @@ import { DependencyGovernanceEngine } from '../dependencies/governance.js';
 import { SpecManager } from '../spec/manager.js';
 import { DecisionLadder } from '../pragmatism/decision-ladder.js';
 import { readConstitution } from '../spec/constitution.js';
+import { parseFrontmatter } from '../utils/frontmatter.js';
 
 export const MCP_TOOLS: McpToolDefinition[] = [
   {
@@ -304,12 +305,18 @@ export class McpServer {
       const skills = entries.map((d) => {
         const file = path.join(targetDir, d.name, 'SKILL.md');
         let description = '';
+        let license: unknown;
+        let compatibility: unknown;
         if (fs.existsSync(file)) {
           const raw = fs.readFileSync(file, 'utf8');
-          const match = raw.match(/description:\s*([^\r\n]+)/);
-          if (match) description = match[1].trim();
+          const parsed = parseFrontmatter<{ description?: string; license?: string; compatibility?: string }>(raw);
+          if (typeof parsed.data.description === 'string') {
+            description = parsed.data.description.trim();
+          }
+          license = parsed.data.license;
+          compatibility = parsed.data.compatibility;
         }
-        return { name: d.name, description };
+        return { name: d.name, description, ...(license ? { license } : {}), ...(compatibility ? { compatibility } : {}) };
       });
       return { skills, count: skills.length };
     }
