@@ -14,7 +14,7 @@ Created by **Aman Katiyar** ([@AmanKtyr](https://github.com/AmanKtyr)).
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node: >=18](https://img.shields.io/badge/Node-%3E%3D18.0.0-green.svg)](package.json)
 [![TypeScript: Strict](https://img.shields.io/badge/TypeScript-Strict-blue.svg)](tsconfig.json)
-[![Tests: Vitest](https://img.shields.io/badge/Tests-41%20Passing-brightgreen.svg)](tests/)
+[![Tests: Vitest](https://img.shields.io/badge/Tests-46%20Passing-brightgreen.svg)](tests/)
 [![Benchmarks: 100%](https://img.shields.io/badge/Benchmarks-100%25-success.svg)](benchmarks/)
 [![MCP: Supported](https://img.shields.io/badge/MCP-Protocol%202024--11--05-purple.svg)](src/mcp/)
 
@@ -104,10 +104,16 @@ tailor init                          # Conduct discovery, stack selection, and i
 tailor constitution                  # View or regenerate .ai/CONSTITUTION.md
 tailor sync                          # Synchronize all 10+ AI agent adapter files
 
-# Skills Governance
-tailor skills list                   # Inspect all 17 agent engineering skills and sync status
-tailor skills sync                   # Mirror all skills into .agents/skills/ for Gemini & Codex
-tailor skills info <name>            # View complete directives and rules for a specific skill
+# Skills Governance (Agent Skills / agentskills.io Standard)
+tailor skills list                   # Inspect all 17 agent engineering skills, spec & sync status
+tailor skills sync                   # Sync to .agents/skills/, skills-lock.json & .well-known discovery
+tailor skills info <name>            # View complete directives, metadata, and resources for a skill
+tailor skills validate [name]        # Validate SKILL.md against the agentskills.io specification
+tailor skills check                  # Verify spec, sync, lockfile & .well-known SHA-256 integrity
+tailor skills init <name>            # Scaffold a new agentskills.io-compliant skill
+tailor skills find [query]           # Search installed skills by keyword or capability
+tailor skills add <source>           # Install a skill from local path or GitHub (owner/repo)
+tailor skills remove <name>          # Uninstall a skill and update lockfile & discovery index
 
 # Spec-Driven Development (SDD) Workflow
 tailor spec init                     # Initialize specs/ directory and constitution
