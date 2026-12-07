@@ -232,5 +232,37 @@ export function createProgram(): Command {
       await runSkillsCommand(process.cwd(), 'init', name, options);
     });
 
+  skillsCmd
+    .command('find [query]')
+    .description('Search installed skills by keyword or capability')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (query, options) => {
+      await runSkillsCommand(process.cwd(), 'find', query, options);
+    });
+
+  skillsCmd
+    .command('check')
+    .description('Verify skill spec compliance, .agents/skills sync, skills-lock.json, and .well-known discovery digests')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (options) => {
+      await runSkillsCommand(process.cwd(), 'check', undefined, options);
+    });
+
+  skillsCmd
+    .command('add <source>')
+    .description('Install a skill from a local directory or GitHub repository (owner/repo or owner/repo@skill)')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (source, options) => {
+      await runSkillsCommand(process.cwd(), 'add', source, options);
+    });
+
+  skillsCmd
+    .command('remove <name>')
+    .description('Remove an installed skill and update skills-lock.json and .well-known discovery index')
+    .option('--json', 'Output machine-readable JSON')
+    .action(async (name, options) => {
+      await runSkillsCommand(process.cwd(), 'remove', name, options);
+    });
+
   return program;
 }

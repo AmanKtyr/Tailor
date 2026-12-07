@@ -37,3 +37,8 @@ jobs:
 
       - name: Build production bundle
         run: npm run build
+
+      - name: Validate Agent Skills & Integrity
+        run: |
+          node dist/cli/bin.js skills validate
+          node dist/cli/bin.js skills check

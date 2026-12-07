@@ -1,0 +1,124 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "accessibility",
+      "type": "skill-md",
+      "description": "Enforces web accessibility (a11y), WCAG 2.1 AA guidelines, keyboard navigation, focus management, semantic HTML, and ARIA patterns. Use when building or auditing UI components, forms, dialogs, or interactive web views.",
+      "url": "/skills/accessibility/SKILL.md",
+      "digest": "sha256:11a64d99c286007e22bcdc0afed0199bb7bd40341c9845e4962c1c8318f775b1"
+    },
+    {
+      "name": "architecture",
+      "type": "skill-md",
+      "description": "Governs software architecture design, modular monolith patterns, layer boundary enforcement, and Architecture Decision Record (ADR) lifecycle management. Use when designing system boundaries, modules, or recording ADRs.",
+      "url": "/skills/architecture/SKILL.md",
+      "digest": "sha256:1ee348db2beeb948e3b59db02fa01965880d74c7b8cee49962cc7794fde704cb"
+    },
+    {
+      "name": "backend",
+      "type": "skill-md",
+      "description": "Governs backend architecture, API endpoints, REST, GraphQL, database schemas, SQL, ORM, Prisma, Drizzle, migrations, transactions, concurrency, idempotency, and error handling standards. Use when building APIs, services, or data layers.",
+      "url": "/skills/backend/SKILL.md",
+      "digest": "sha256:4eb9f00b6a4b49100695531af68b998252ac08db5f3a8eaec896edeba9d7a430"
+    },
+    {
+      "name": "dependency-governance",
+      "type": "skill-md",
+      "description": "Evaluates new and installed packages, npm install, pip install, package audit, micro-packages, supply-chain security, maintenance status, and license compatibility. Use when adding, upgrading, or auditing external dependencies.",
+      "url": "/skills/dependency-governance/SKILL.md",
+      "digest": "sha256:da8934297122fb8551abb0b802cc7665869d0377503dbef67522e94f6fca974f"
+    },
+    {
+      "name": "documentation",
+      "type": "skill-md",
+      "description": "Governs code comments, API documentation, JSDoc/TSDoc typing docs, README standards, and prevents verbose filler documentation. Use when writing or reviewing public APIs, docstrings, or technical docs.",
+      "url": "/skills/documentation/SKILL.md",
+      "digest": "sha256:2d116f327b2e393faf5895a415dc4323bf65ed73176144e3bb8f2e325bd1fea9"
+    },
+    {
+      "name": "frontend",
+      "type": "skill-md",
+      "description": "Governs frontend development, UI components, React, Vue, Svelte, design system tokens, CSS, Tailwind, buttons, modals, forms, and responsive web performance optimization. Use when creating or modifying client UI components or views.",
+      "url": "/skills/frontend/SKILL.md",
+      "digest": "sha256:1f61b45dd996e61fa53d69d6c1714f27d3053f306a57db89cef5e175f64fc783"
+    },
+    {
+      "name": "pragmatism",
+      "type": "skill-md",
+      "description": "Enforces radical pragmatic simplicity, standard library utilization, zero-bloat software engineering, and the 7-step decision ladder across all major languages. Use when evaluating complexity, abstractions, or new dependencies.",
+      "url": "/skills/pragmatism/SKILL.md",
+      "digest": "sha256:4e6bcdb79e4d238613da6e0b67d237bb20b3676b8c28cbab4bdba1c152cad3cd"
+    },
+    {
+      "name": "project-init",
+      "type": "skill-md",
+      "description": "Guides project initialization, interactive product discovery, developer expertise assessment, stack selection matrix, and automated Architecture Decision Record (ADR) setup. Use when bootstrapping a new project or running /init-project.",
+      "url": "/skills/project-init/SKILL.md",
+      "digest": "sha256:4b3b7890bab0169faf5e79228a7f82bfae5054fa9642066e5815ff6963d4c264"
+    },
+    {
+      "name": "project-memory",
+      "type": "skill-md",
+      "description": "Manages the .ai/ progressive project memory layer, context window optimization, document synchronization, and live drift detection between source reality and cached memory. Use when updating or verifying .ai/ memory files.",
+      "url": "/skills/project-memory/SKILL.md",
+      "digest": "sha256:3139d251747db70d25247ea109b188ed6e1b6cc7f845d4091e26802cbc74d023"
+    },
+    {
+      "name": "refactoring",
+      "type": "skill-md",
+      "description": "Governs code refactoring, code cleanup, deduplication, extract function, technical debt, dead code pruning, and architectural restructuring without regressions. Use when simplifying or restructuring existing code.",
+      "url": "/skills/refactoring/SKILL.md",
+      "digest": "sha256:1c5fa13909c1f73b6f64afa2612eb58718d1d40f5446e9905f4469b145839b70"
+    },
+    {
+      "name": "reuse-first",
+      "type": "skill-md",
+      "description": "Enforces reuse-first software engineering. Prevents duplicate components, utilities, hooks, functions, CSS classes, and abstractions by searching existing workspace code first. Use when creating or refactoring helpers, hooks, or components.",
+      "url": "/skills/reuse-first/SKILL.md",
+      "digest": "sha256:017f16f26fca844be437c51ddee929b2c9933171426529b3b3e1e6f66a71f586"
+    },
+    {
+      "name": "review",
+      "type": "skill-md",
+      "description": "Guides comprehensive code and architecture reviews (/review or tailor review), evaluating duplication, security risks, performance bottlenecks, and convention adherence. Use when reviewing pull requests, diffs, or architecture.",
+      "url": "/skills/review/SKILL.md",
+      "digest": "sha256:71223690fa35a4b3666fbbd1ffcfe742c57bd9fc0e1ccdc9dca062bc515ec1c1"
+    },
+    {
+      "name": "security",
+      "type": "skill-md",
+      "description": "Enforces security engineering principles, OWASP Top 10 defenses, zero hardcoded secrets, auth, JWT, passwords, CORS, encryption, XSS, SQLi, IDOR, SSRF, and vulnerability scanning. Use when implementing auth, APIs, or running security audits.",
+      "url": "/skills/security/SKILL.md",
+      "digest": "sha256:f1805385349694052f946ca22ea87fa7eed4ee7811a28a17e1d5abe0a583e524"
+    },
+    {
+      "name": "seo",
+      "type": "skill-md",
+      "description": "Governs Technical SEO, Google Helpful Content (E-E-A-T) compliance, organic search ranking, and human-grade anti-AI content writing for public web applications. Use when building public-facing pages, metadata, or sitemaps.",
+      "url": "/skills/seo/SKILL.md",
+      "digest": "sha256:88957e9764a69733b2c3b033fdcd23f2fcef6bdb34bce30ad3b8d8aad15b7dd9"
+    },
+    {
+      "name": "spec-driven-dev",
+      "type": "skill-md",
+      "description": "Enforces Spec-Driven Development (SDD). Converts user intent into formal specifications, reuse-aware technical architecture plans, and granular, verified task checklists. Use when planning medium-to-large features or subsystem changes.",
+      "url": "/skills/spec-driven-dev/SKILL.md",
+      "digest": "sha256:557b2c13b712dbeb7708022ed6167df91b6998f5cad3aa77f4a398167cac169e"
+    },
+    {
+      "name": "tailor-core",
+      "type": "skill-md",
+      "description": "Core Tailor software engineering framework. ALWAYS activate before writing, editing, or reviewing code when Tailor skills are installed. Governs automatic domain-skill routing, Spec-Driven Development (SDD), the 7-step decision ladder, progressive project memory (.ai/), and AST semantic code reuse. Use when operating as an AI coding agent in any repository with Tailor skills installed.",
+      "url": "/skills/tailor-core/SKILL.md",
+      "digest": "sha256:e78383aeafddece5c3251053af615ab2543d945aabd1b6f697459561155aab9c"
+    },
+    {
+      "name": "testing",
+      "type": "skill-md",
+      "description": "Governs automated testing discipline, unit tests, integration tests, vitest, jest, pytest, mocking boundaries, anti-flakiness, behavioral assertions, regression tests, and truthful verification. Use when writing, fixing, or running tests.",
+      "url": "/skills/testing/SKILL.md",
+      "digest": "sha256:17b7f2414cd018d0fb3697f5aed903a391c824510f02b6f7879be71c1ca588a9"
+    }
+  ]
+}

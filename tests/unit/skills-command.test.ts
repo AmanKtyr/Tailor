@@ -64,4 +64,54 @@ describe('Skills CLI Command', () => {
     expect(process.exitCode).toBe(1);
     process.exitCode = undefined;
   });
+
+  it('generates skills-lock.json and .well-known/agent-skills/index.json on sync and verifies integrity with check', async () => {
+    await runSkillsCommand(tempDir, 'init', 'api-security', { json: true });
+    await runSkillsCommand(tempDir, 'sync', undefined, { json: true });
+
+    const lockPath = path.join(tempDir, 'skills-lock.json');
+    const discoveryPath = path.join(tempDir, '.well-known', 'agent-skills', 'index.json');
+    expect(fs.existsSync(lockPath)).toBe(true);
+    expect(fs.existsSync(discoveryPath)).toBe(true);
+
+    const lock = JSON.parse(fs.readFileSync(lockPath, 'utf8'));
+    expect(lock.skills['api-security'].digest).toMatch(/^sha256:[a-f0-9]{64}$/);
+
+    process.exitCode = undefined;
+    await runSkillsCommand(tempDir, 'check', undefined, { json: true });
+    expect(process.exitCode).toBeUndefined();
+
+    // Tamper with SKILL.md and confirm check detects SHA-256 drift
+    fs.appendFileSync(path.join(tempDir, 'skills', 'api-security', 'SKILL.md'), '\n<!-- tampered -->\n');
+    await runSkillsCommand(tempDir, 'check', undefined, { json: true });
+    expect(process.exitCode).toBe(1);
+    process.exitCode = undefined;
+  });
+
+  it('supports find, add from local path, and remove', async () => {
+    const externalDir = fs.mkdtempSync(path.join(os.tmpdir(), 'tailor-external-skill-'));
+    try {
+      const extSkillDir = path.join(externalDir, 'custom-lint');
+      fs.mkdirSync(extSkillDir, { recursive: true });
+      fs.writeFileSync(
+        path.join(extSkillDir, 'SKILL.md'),
+        `---\nname: custom-lint\ndescription: Custom linting rules. Use when linting.\nlicense: MIT\n---\n# Custom Lint`
+      );
+
+      process.exitCode = undefined;
+      await runSkillsCommand(tempDir, 'add', extSkillDir, { json: true });
+      expect(process.exitCode).toBeUndefined();
+      expect(fs.existsSync(path.join(tempDir, 'skills', 'custom-lint', 'SKILL.md'))).toBe(true);
+      expect(fs.existsSync(path.join(tempDir, '.agents', 'skills', 'custom-lint', 'SKILL.md'))).toBe(true);
+
+      await runSkillsCommand(tempDir, 'find', 'lint', { json: true });
+      expect(process.exitCode).toBeUndefined();
+
+      await runSkillsCommand(tempDir, 'remove', 'custom-lint', { json: true });
+      expect(process.exitCode).toBeUndefined();
+      expect(fs.existsSync(path.join(tempDir, 'skills', 'custom-lint'))).toBe(false);
+    } finally {
+      fs.rmSync(externalDir, { recursive: true, force: true });
+    }
+  });
 });

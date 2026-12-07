@@ -1,0 +1,108 @@
+{
+  "lockfileVersion": 1,
+  "generatedBy": "@amanktyr/tailor",
+  "skills": {
+    "accessibility": {
+      "name": "accessibility",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:11a64d99c286007e22bcdc0afed0199bb7bd40341c9845e4962c1c8318f775b1"
+    },
+    "architecture": {
+      "name": "architecture",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:1ee348db2beeb948e3b59db02fa01965880d74c7b8cee49962cc7794fde704cb"
+    },
+    "backend": {
+      "name": "backend",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:4eb9f00b6a4b49100695531af68b998252ac08db5f3a8eaec896edeba9d7a430"
+    },
+    "dependency-governance": {
+      "name": "dependency-governance",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:da8934297122fb8551abb0b802cc7665869d0377503dbef67522e94f6fca974f"
+    },
+    "documentation": {
+      "name": "documentation",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:2d116f327b2e393faf5895a415dc4323bf65ed73176144e3bb8f2e325bd1fea9"
+    },
+    "frontend": {
+      "name": "frontend",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:1f61b45dd996e61fa53d69d6c1714f27d3053f306a57db89cef5e175f64fc783"
+    },
+    "pragmatism": {
+      "name": "pragmatism",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:4e6bcdb79e4d238613da6e0b67d237bb20b3676b8c28cbab4bdba1c152cad3cd"
+    },
+    "project-init": {
+      "name": "project-init",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:4b3b7890bab0169faf5e79228a7f82bfae5054fa9642066e5815ff6963d4c264"
+    },
+    "project-memory": {
+      "name": "project-memory",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:3139d251747db70d25247ea109b188ed6e1b6cc7f845d4091e26802cbc74d023"
+    },
+    "refactoring": {
+      "name": "refactoring",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:1c5fa13909c1f73b6f64afa2612eb58718d1d40f5446e9905f4469b145839b70"
+    },
+    "reuse-first": {
+      "name": "reuse-first",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:017f16f26fca844be437c51ddee929b2c9933171426529b3b3e1e6f66a71f586"
+    },
+    "review": {
+      "name": "review",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:71223690fa35a4b3666fbbd1ffcfe742c57bd9fc0e1ccdc9dca062bc515ec1c1"
+    },
+    "security": {
+      "name": "security",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:f1805385349694052f946ca22ea87fa7eed4ee7811a28a17e1d5abe0a583e524"
+    },
+    "seo": {
+      "name": "seo",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:88957e9764a69733b2c3b033fdcd23f2fcef6bdb34bce30ad3b8d8aad15b7dd9"
+    },
+    "spec-driven-dev": {
+      "name": "spec-driven-dev",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:557b2c13b712dbeb7708022ed6167df91b6998f5cad3aa77f4a398167cac169e"
+    },
+    "tailor-core": {
+      "name": "tailor-core",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:e78383aeafddece5c3251053af615ab2543d945aabd1b6f697459561155aab9c"
+    },
+    "testing": {
+      "name": "testing",
+      "version": "1.4.0",
+      "source": "local",
+      "digest": "sha256:17b7f2414cd018d0fb3697f5aed903a391c824510f02b6f7879be71c1ca588a9"
+    }
+  }
+}
